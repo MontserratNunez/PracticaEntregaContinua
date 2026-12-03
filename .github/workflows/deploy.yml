@@ -25,7 +25,7 @@ jobs:
           context: .
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-devops:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-devops:v1
             ${{ secrets.DOCKERHUB_USERNAME }}/hola-mundo-devops:${{ github.sha }}
 
       - name: Trigger Render deploy
